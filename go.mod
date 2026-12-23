@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/gofiber/fiber/v3 v3.6.1
 	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	golang.org/x/net v0.65.0
 )
 
